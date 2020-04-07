@@ -123,13 +123,16 @@ The reviewers should review the PR in **24 hours** and leave their comments. Not
 
     This time you might not have to squash anything.
 
-2. Checkout to master: 
+2. Push on your feature branch so that your PR will get closed automatically. You might have to force-push, in that case use the `-f` flag.
+    * `git push` or `git push -f`
+
+3. Checkout to master: 
     * `git checkout master`
 
-3. Retrieve the changes from your feature branch to master: 
+4. Retrieve the changes from your feature branch to master: 
     * `git rebase your-name.new-feature-branch`
 
-4. Push to remote master: 
+5. Push to remote master: 
     * `git push`
 
 Congratulations! You are ready to contribute A2SV!
